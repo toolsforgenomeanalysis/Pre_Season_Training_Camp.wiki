@@ -7,6 +7,9 @@ My two advices are
 2. If you have bioinformatics background, please skip this completely.
 
 ______
-(This course will use some linux command line & R. Although very basic levels are needed (=usually students learn quickly and there is no problem), we noticed some students want to head start. Here are some materials for warming up.)
 
+Introduction to R
+
+Ppt file: https://drive.google.com/open?id=1pt1B7UrZ0DGsjPMvPY78mqHIDAhiL-zo 
+Video lecture (Recording of Sijung's Previous Lecture) (39:51): https://connect.johnshopkins.edu/p4w68bu49jz/
 
