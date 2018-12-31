@@ -6,3 +6,7 @@ My two advices are
 1. Don't over study yet (your academic term didn't start yet)
 2. If you have bioinformatics background, please skip this completely.
 
+______
+(This course will use some linux command line & R. Although very basic levels are needed (=usually students learn quickly and there is no problem), we noticed some students want to head start. Here are some materials for warming up.)
+
+
