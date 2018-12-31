@@ -6,6 +6,7 @@ My two advices are
 1. Don't over study yet (your academic term didn't start yet)
 2. If you have bioinformatics background, please skip this completely.
 
+(* These lectures were recorded in Fall 2018)
 ______
 
 Introduction to R
