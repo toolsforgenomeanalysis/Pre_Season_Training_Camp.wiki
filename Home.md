@@ -8,9 +8,18 @@ My two advices are
 
 (* These lectures were recorded in Fall 2018)
 ______
+Introduction to command line & basic linux commands
+* Ppt file: https://drive.google.com/open?id=1VCClgyYdwRfUa1CDVaWXnI6NFxqeHZQC
+* Video lecture (27:53): https://connect.johnshopkins.edu/p2p4jj5q45k/
+
+______
 
 Introduction to R
 
 * Ppt file: https://drive.google.com/open?id=1pt1B7UrZ0DGsjPMvPY78mqHIDAhiL-zo 
-* Video lecture (Recording of Sijung's Previous Lecture) (39:51): https://connect.johnshopkins.edu/p4w68bu49jz/
+* Video lecture (39:51): https://connect.johnshopkins.edu/p4w68bu49jz/
 
+______
+Introduction to Next Generation Sequencing
+* Ppt file: https://drive.google.com/open?id=1DHg23KnkxlRN90d32gZ5aU_HEVGRoC6f
+* Video lecture 
