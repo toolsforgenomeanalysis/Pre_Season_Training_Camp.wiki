@@ -7,8 +7,14 @@ My two advices are
 2. If you have bioinformatics background, please skip this completely.
 
 (* These lectures were recorded previously during synchronous online lecture sessions.)
+
 (* Materials from Introduction to command-line & basic linux commands & introduction to R will not be tested directly.)
+
 (* These materials will be uploaded to Blackboard as well.)
+
+Cheers,
+
+Sajung & Sijung
 ______
 Introduction to command-line & basic linux commands
 * Ppt file: https://drive.google.com/open?id=1VCClgyYdwRfUa1CDVaWXnI6NFxqeHZQC
