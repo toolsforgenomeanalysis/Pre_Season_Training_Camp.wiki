@@ -1,4 +1,4 @@
-Welcome to the Pre_Season_Training_Camp wiki for Tools for Genome Analysis course!
+Welcome to the Pre_Season_Training_Camp Wiki for Tools for Genome Analysis course!
 
 The foundation for success in next academic term is built with a good off-season training program.  It's important for students to use the off-season (summer or winter break) to prepare their brain ready for academic studying. This short pre-season training program addresses various aspects of academic fitness and attributes. 
 
