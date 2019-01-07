@@ -2,7 +2,7 @@ Welcome to the Pre_Season_Training_Camp wiki for Tools for Genome Analysis cours
 
 The foundation for success in next academic term is built with a good off-season training program.  It's important for students to use the off-season (summer or winter break) to prepare their brain ready for academic studying. This short pre-season training program addresses various aspects of academic fitness and attributes. 
 
-My two advices are 
+Our two advices are 
 1. Don't over study yet (your academic term didn't start yet)
 2. If you have bioinformatics background and/or programming experiences, you can skip this completely.
 
