@@ -6,7 +6,7 @@ My two advices are
 1. Don't over study yet (your academic term didn't start yet)
 2. If you have bioinformatics background, please skip this completely.
 
-(* These lectures were recorded in Fall 2018)
+(* These lectures were recorded previously during synchronous online lecture sessions.)
 ______
 Introduction to command line & basic linux commands
 * Ppt file: https://drive.google.com/open?id=1VCClgyYdwRfUa1CDVaWXnI6NFxqeHZQC
@@ -21,5 +21,5 @@ Introduction to R
 
 ______
 Introduction to Next Generation Sequencing
-* Ppt file: https://drive.google.com/open?id=1DHg23KnkxlRN90d32gZ5aU_HEVGRoC6f
-* Video lecture 
+* Ppt file: https://drive.google.com/drive/u/5/folders/1xdlHO4MumAoMNSzCPkmqV6HH4EjnO_Ii
+* Video lecture (27:11): https://connect.johnshopkins.edu/p389mk7dgb3/ 
