@@ -23,5 +23,5 @@ Introduction to R
 
 ______
 Introduction to Next Generation Sequencing
-* Ppt file: https://drive.google.com/drive/u/5/folders/1xdlHO4MumAoMNSzCPkmqV6HH4EjnO_Ii
+* Ppt file: https://drive.google.com/file/d/1DHg23KnkxlRN90d32gZ5aU_HEVGRoC6f/view?usp=sharing
 * Video lecture (27:11): https://connect.johnshopkins.edu/p389mk7dgb3/ 
