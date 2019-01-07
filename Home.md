@@ -4,7 +4,7 @@ The foundation for success in next academic term is built with a good off-season
 
 My two advices are 
 1. Don't over study yet (your academic term didn't start yet)
-2. If you have bioinformatics background, please skip this completely.
+2. If you have bioinformatics background and/or programming experiences, you can skip this completely.
 
 (* These lectures were recorded previously during synchronous online lecture sessions.)
 
