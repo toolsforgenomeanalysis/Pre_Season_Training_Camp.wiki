@@ -10,7 +10,10 @@ Our two advices are
 
 (* Materials from Introduction to command-line & basic linux commands & introduction to R will not be tested directly.)
 
+(* During the course, you would have a few chances to use command-line and R for genome analysis. Although it is not necessary to master these in order to go through the course materials, getting to familarize these could be helpful.)
+
 (* These materials will be uploaded to Blackboard as well.)
+
 
 Cheers,
 
