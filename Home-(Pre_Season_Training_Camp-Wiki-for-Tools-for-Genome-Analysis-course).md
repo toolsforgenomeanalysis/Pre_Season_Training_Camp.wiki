@@ -20,17 +20,13 @@ Cheers,
 Sajung & Sijung
 ______
 Introduction to command-line & basic linux commands
-* Ppt file: https://drive.google.com/open?id=1VCClgyYdwRfUa1CDVaWXnI6NFxqeHZQC
-* Video lecture (27:53): https://connect.johnshopkins.edu/p2p4jj5q45k/
+* Ppt file: https://drive.google.com/open?id=1SRlbjh0opSp9jFCmg8l1Drj4-fl-CMaS
+* Video lecture (24:00): https://drive.google.com/open?id=18qMlIVGo2E3EyfmLOppoTTp2L4hlumMN
 
 ______
 
 Introduction to R
 
-* Ppt file: https://drive.google.com/open?id=1pt1B7UrZ0DGsjPMvPY78mqHIDAhiL-zo 
-* Video lecture (39:51): https://connect.johnshopkins.edu/p4w68bu49jz/
+* Ppt file: https://drive.google.com/open?id=1v76gmYB9tM4SedLiUaqXeU6ztEXR_Mrt
+* Video lecture (28:13): https://drive.google.com/open?id=1qtuiv3Nl31Wiy0HXoRjn8xPvo9F6Ujeg
 
-______
-Introduction to Next Generation Sequencing
-* Ppt file: https://drive.google.com/file/d/1DHg23KnkxlRN90d32gZ5aU_HEVGRoC6f/view?usp=sharing
-* Video lecture (27:11): https://connect.johnshopkins.edu/p389mk7dgb3/ 
