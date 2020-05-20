@@ -21,12 +21,12 @@ Sajung & Sijung
 ______
 Introduction to command-line & basic linux commands
 * Ppt file: https://drive.google.com/open?id=1SRlbjh0opSp9jFCmg8l1Drj4-fl-CMaS
-* Video lecture (24:00): https://drive.google.com/open?id=18qMlIVGo2E3EyfmLOppoTTp2L4hlumMN
+* Video lecture (24:00)(30MB): https://drive.google.com/open?id=18qMlIVGo2E3EyfmLOppoTTp2L4hlumMN
 
 ______
 
 Introduction to R
 
 * Ppt file: https://drive.google.com/open?id=1v76gmYB9tM4SedLiUaqXeU6ztEXR_Mrt
-* Video lecture (28:13): https://drive.google.com/open?id=1qtuiv3Nl31Wiy0HXoRjn8xPvo9F6Ujeg
+* Video lecture (28:13)(42MB): https://drive.google.com/open?id=1qtuiv3Nl31Wiy0HXoRjn8xPvo9F6Ujeg
 
